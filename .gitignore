@@ -1,0 +1,13 @@
+# Generated local data and training artifacts
+/data/
+/tuner_runs/
+/results_bundle.zip
+*.keras
+*.h5
+*.ckpt*
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+tensorflow==2.21.0
+keras==3.13.2
+keras-tuner==1.4.8
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+jupyter
